@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Brototype AI Phishing Detector</title>
+<style>
+body{
+font-family:Arial;
+text-align:center;
+background:#0f172a;
+color:white;
+}
+
+.container{
+margin-top:120px;
+}
+
+input{
+padding:12px;
+width:400px;
+}
+
+button{
+padding:12px;
+background:#22c55e;
+border:none;
+color:white;
+}
+
+.result{
+margin-top:20px;
+font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🛡 Brototype AI Phishing Detector</h1>
+
+<p>Enter feature values separated by commas</p>
+
+<form method="POST">
+
+<input name="features" placeholder="Example: 1,0,1,0,1">
+
+<br><br>
+
+<button type="submit">Check Website</button>
+
+</form>
+
+{% if prediction %}
+<div class="result">
+{{ prediction }}
+</div>
+{% endif %}
+
+</div>
+
+</body>
+</html>
